@@ -16,6 +16,7 @@ jobs:
           cp -a MojoLauncher-3_openjdk/. .
           rm -rf MojoLauncher-3_openjdk part1.zip part2.zip
           chmod +x gradlew
+          cp colors.xml app_mojo/src/main/res/values/colors.xml
 
       - name: Get submodules
         run: |
